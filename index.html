@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Joguinho da bulacha</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Menu Lateral -->
+    <nav class="sidebar">
+      <h2>Clicker Menu</h2>
+      <ul>
+        <li class="active" data-section="home">🏠 Início</li>
+        <li data-section="click">🍪 Bolachão</li>
+        <li data-section="store">🛍️ SuperMercadinho</li>
+        <li data-section="production">⚙️ Produção</li>
+        <li data-section="stats">📈 Estatísticas</li>
+        <li data-section="achievements">🎯 Conquistas</li>
+        <li data-section="minigame">🧪 Minijogo</li>
+        <li data-section="resources">💡 Curiosidades</li>
+        <li data-section="settings">🔧 Configurações</li>
+        <li data-section="about">💬 Sobre</li>
+      </ul>
+    </nav>
+
+    <!-- Conteúdo Principal -->
+    <main class="content">
+      <section id="home" class="section active">
+        <h1>🏠 Início</h1>
+        <p>Está entediado? Nao vai se preocupando, esse jogo foi feito para prender sua atençao por alguns minutos. poucos? talvez.</p>
+        <img src="imagens/cookie.avif" alt="Jogo do cookie" width="800" >
+        <p>Deu Vontade? Não fique só nela</p>
+        <p>Aperte no botão Bolachão para começar</p>
+
+      </section>
+
+      <section id="click" class="section">
+        <h1>👆 Click</h1>
+        <img id="cookie" src="imagens/10238801.jpg" alt="Biscoito" class="cookie">
+        <p>Pontos: <span id="points">0</span></p>
+      </section>
+
+      <section id="store" class="section">
+        <h1>🛍️ Loja de Upgrades</h1>
+        <p>Compre melhorias para aumentar seus pontos por clique ou por segundo.</p>
+        <div id="upgrade-list" class="grid"></div>
+      </section>
+
+      <section id="production" class="section">
+        <h1>⚙️ Produção Automática</h1>
+        <p>Geradores que produzem pontos por segundo. (Integraremos geradores dedicados depois.)</p>
+        <p>Vai demorar bastante até</p>
+      </section>
+
+      <section id="stats" class="section">
+        <h1>📈 Estatísticas</h1>
+        <p>Pontos: <span id="stat-points">0</span></p>
+        <p>Pontos por Clique: <span id="stat-ppc">0</span></p>
+        <p>Pontos por Segundo: <span id="stat-pps">0</span></p>
+      </section>
+
+      <section id="achievements" class="section">
+        <h1>🎯 Conquistas</h1>
+        <ul id="achievements-list"></ul>
+      </section>
+
+      <section id="minigame" class="section">
+        <h1>🧪 Minijogo: Sorte!</h1>
+        <button id="minigame-btn" class="btn">Tentar a sorte (Custa 50 pts)</button>
+        <p id="minigame-result"></p>
+      </section>
+
+      <section id="resources" class="section">
+        <h1>❓❔ Curiosidades sobre o estilo</h1>
+        <h1>Interessante?</h1>
+        <p>A ideia dos jogos clickers — aqueles em que você fica clicando em um botão para ganhar pontos — vem de uma mistura de conceitos <br>
+          antigos de jogos e experiências com mecânicas simples que são, de alguma forma, viciantes.</p>
+        <p>Tudo começou lá atrás, nos anos 80 e 90, quando muitos jogos já tinham ações repetitivas: apertar botões, coletar moedas, ganhar `<br>
+          pontos. Alguns até automatizavam partes do jogo, como o Progress Quest em 2002, que praticamente parodiava RPGs ao fazer todo o progresso sozinho.</p>
+        <p>Mas foi em 2013 que os clickers modernos explodiram com o Cookie Clicker, criado por Julien Thiennot (conhecido como Orteil). <br>
+          A ideia era simples: clicar em um biscoito gigante para ganhar mais biscoitos, depois investir em melhorias que gerassem biscoitos <br>
+          automaticamente. E funcionou demais! O jogo mostrou que uma ação simples podia prender a atenção das pessoas por horas, justamente <br>
+          porque cada clique dava uma recompensa imediata e visível.</p>
+        <p>O segredo desses jogos está na psicologia: cada clique gera pontos, você vê seu progresso, sente aquela sensação boa de evolução e <br>
+          quer continuar clicando. É um ciclo de recompensa que prende, de um jeito parecido com redes sociais ou jogos de azar, só que muito mais inocente.</p>
+        <p>Depois de Cookie Clicker, surgiram muitos outros jogos clicker ou idle, incluindo versões que automatizam cliques e permitem planejar <br>
+          upgrades e estratégias. Hoje, essa mecânica simples aparece em jogos de celular, web e até em consoles, sempre explorando a ideia de dar <br>
+          progresso constante ao jogador, mesmo com ações repetitivas.</p>
+          <p>Em resumo: os clickers nasceram de algo simples, mas se tornaram um sucesso porque transformam ações repetitivas em uma experiência viciante, <br>
+            onde você sente progresso contínuo sem precisar de habilidades complexas — só de clicar.</p>
+      </section>
+
+      <section id="settings" class="section">
+        <h1>🔧 Configurações</h1>
+        <button class="btn" id="theme-toggle">Alternar Tema Claro/Escuro</button>
+        <button class="btn danger" id="reset-btn">Resetar Jogo</button>
+      </section>
+
+      <section id="about" class="section">
+        <h1>💬 Sobre o Jogo</h1>
+        <p>Feito por Matheus e Heitor. Inspiração: Cookie Clicker.</p>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
